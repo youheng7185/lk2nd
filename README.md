@@ -1,7 +1,7 @@
 ![An image of multiple devices showing lk2nd menu](Documentation/.assets/header.jpg)
 
 ```
-make -j"$(nproc)" TOOLCHAIN_PREFIX=arm-none-eabi- lk2nd-msm8952l
+make -j"$(nproc)" TOOLCHAIN_PREFIX=arm-none-eabi- lk2nd-msm8952
 ```
 
 # lk2nd
